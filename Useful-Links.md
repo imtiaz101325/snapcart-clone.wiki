@@ -4,3 +4,4 @@
 * https://join-monster.readthedocs.io/en/latest/problem/
 * https://knexjs.org/
 * https://hackernoon.com/how-we-happily-dockerized-our-development-environment-part-1-2-b05fd6927a53
+* https://gist.github.com/laurenfazah/e0b0033cdc40a313d4710cc04e654556
