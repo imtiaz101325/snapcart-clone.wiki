@@ -5,3 +5,5 @@
 * https://knexjs.org/
 * https://hackernoon.com/how-we-happily-dockerized-our-development-environment-part-1-2-b05fd6927a53
 * https://gist.github.com/laurenfazah/e0b0033cdc40a313d4710cc04e654556
+* https://mherman.org/blog/test-driven-development-with-node/
+* https://medium.com/@xoor/coding-a-graphql-api-with-node-js-c02d617f49f4
