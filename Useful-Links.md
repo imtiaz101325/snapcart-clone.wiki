@@ -8,3 +8,6 @@
 * https://mherman.org/blog/test-driven-development-with-node/
 * https://medium.com/@xoor/coding-a-graphql-api-with-node-js-c02d617f49f4
 * https://devhints.io/knex
+* https://www.howtographql.com
+* https://www.howtographql.com/react-apollo/0-introduction/
+* https://www.howtographql.com/graphql-js/0-introduction/
