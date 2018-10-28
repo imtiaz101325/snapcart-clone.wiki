@@ -11,3 +11,4 @@
 * https://www.howtographql.com
 * https://www.howtographql.com/react-apollo/0-introduction/
 * https://www.howtographql.com/graphql-js/0-introduction/
+* [apollo file upload](https://www.apollographql.com/docs/guides/file-uploads.html)
