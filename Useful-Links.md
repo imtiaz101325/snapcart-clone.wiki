@@ -13,3 +13,4 @@
 * https://www.howtographql.com/graphql-js/0-introduction/
 * [apollo file upload](https://www.apollographql.com/docs/guides/file-uploads.html)
 * [python query builder](https://pypika.readthedocs.io/en/latest/)
+* [Getting started with Tesseract](https://medium.freecodecamp.org/getting-started-with-tesseract-part-i-2a6a6b1cf75e)
