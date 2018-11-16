@@ -14,3 +14,4 @@
 * [apollo file upload](https://www.apollographql.com/docs/guides/file-uploads.html)
 * [python query builder](https://pypika.readthedocs.io/en/latest/)
 * [Getting started with Tesseract](https://medium.freecodecamp.org/getting-started-with-tesseract-part-i-2a6a6b1cf75e)
+* [How to Build a Kick-Ass Mobile Document Scanner in Just 5 Minutes](https://www.pyimagesearch.com/2014/09/01/build-kick-ass-mobile-document-scanner-just-5-minutes/)
